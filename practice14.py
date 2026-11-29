@@ -9,6 +9,7 @@ for line in f:
     parts = line.split(",")     
     # 按逗号拆成列表
     name = parts[0]                     # "张三"
-    score = int(parts[1])               # "90" → 90，字符串要转数字
-    print(name, "的分数是", score)
+    score = int(parts[1])  
+    if score > 80:          # "90" → 90，字符串要转数字
+        print(name, "的分数是", score)
 f.close()
