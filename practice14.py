@@ -6,10 +6,10 @@ file = folder / "demo.txt"                              # / 拼路径
 f = open(file, "r", encoding="utf-8")   # r = 只读；utf-8 防中文乱码
 for line in f:
     line = line.strip()                 # 去掉行尾的换行符 \n
-    parts = line.split(",")     
-    # 按逗号拆成列表
+    parts = line.split(",")             # 按逗号拆成列表
     name = parts[0]                     # "张三"
     score = int(parts[1])  
+    
     if score > 80:          # "90" → 90，字符串要转数字
         print(name, "的分数是", score)
 f.close()
